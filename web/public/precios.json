@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-28T04:26:20.353Z",
+  "generado": "2026-12-01T01:32:24.626Z",
   "bloques": [
     {
       "id": "gordo",
@@ -15,156 +15,30 @@
       },
       "categorias": [
         {
-          "nombre": "Novillo EyB 431-460",
-          "min": 3850,
-          "max": 4500,
-          "prom": 4228.53,
-          "variacion": 0.8
-        },
-        {
-          "nombre": "Novillo EyB 461-490",
-          "min": 4000,
-          "max": 4400,
-          "prom": 4238.259,
-          "variacion": -2.6
-        },
-        {
-          "nombre": "Novillo EyB 491-520",
-          "min": 3700,
-          "max": 4450,
-          "prom": 4172.359,
-          "variacion": 0
-        },
-        {
-          "nombre": "Novillo EyB +520",
-          "min": 3200,
-          "max": 4200,
-          "prom": 3586.039,
-          "variacion": -4.5
-        },
-        {
-          "nombre": "Novillo liviano",
-          "min": 3700,
-          "max": 4200,
-          "prom": 3947.198,
-          "variacion": 4.8
-        },
-        {
-          "nombre": "Novillo pesado",
-          "min": 3800,
-          "max": 3800,
-          "prom": 3800,
-          "variacion": 1.7
-        },
-        {
-          "nombre": "Novillo overo",
-          "min": 3200,
-          "max": 3700,
-          "prom": 3480.728,
-          "variacion": -6.3
-        },
-        {
-          "nombre": "Novillito EyB liviano",
-          "min": 2400,
-          "max": 5050,
-          "prom": 4459.589,
-          "variacion": 1.6
-        },
-        {
-          "nombre": "Novillito EyB pesado",
-          "min": 3500,
-          "max": 4600,
-          "prom": 4177.576,
-          "variacion": -1.9
-        },
-        {
-          "nombre": "Novillito",
-          "min": 3600,
-          "max": 4400,
-          "prom": 4072.181,
-          "variacion": 9.1
-        },
-        {
-          "nombre": "Vaquillona EyB liviana",
-          "min": 2900,
-          "max": 5100,
-          "prom": 4315.189,
-          "variacion": 3.2
-        },
-        {
-          "nombre": "Vaquillona EyB pesada",
-          "min": 3100,
-          "max": 4300,
-          "prom": 3777.336,
-          "variacion": 7
-        },
-        {
-          "nombre": "Vaquillona",
-          "min": 2500,
-          "max": 4300,
-          "prom": 3318.912,
-          "variacion": -7.8
-        },
-        {
           "nombre": "Vaca buena",
-          "min": 2400,
-          "max": 3150,
-          "prom": 2897.027,
-          "variacion": -3.4
+          "min": 2900,
+          "max": 3000,
+          "prom": 2933.147,
+          "variacion": 1.2
         },
         {
           "nombre": "Vaca regular",
-          "min": 1900,
-          "max": 3300,
-          "prom": 2656.305,
-          "variacion": -2.3
-        },
-        {
-          "nombre": "Vaca conserva",
-          "min": 2000,
-          "max": 3000,
-          "prom": 2392.805,
-          "variacion": 2.8
-        },
-        {
-          "nombre": "Vaca conserva inferior",
-          "min": 2000,
-          "max": 2600,
-          "prom": 2376.257,
-          "variacion": 2.8
+          "min": 2800,
+          "max": 2800,
+          "prom": 2800,
+          "variacion": 5.4
         },
         {
           "nombre": "Toro",
-          "min": 2700,
-          "max": 3600,
-          "prom": 3320.626,
-          "variacion": -1.4
-        },
-        {
-          "nombre": "Toro regular",
-          "min": 2700,
-          "max": 3600,
-          "prom": 2965.507,
-          "variacion": -2.7
-        },
-        {
-          "nombre": "MEJ EyB",
-          "min": 3400,
-          "max": 4500,
-          "prom": 3989.179,
-          "variacion": 4.3
-        },
-        {
-          "nombre": "MEJ regular",
-          "min": 3800,
-          "max": 3800,
-          "prom": 3316.585,
-          "variacion": -2.3
+          "min": 3300,
+          "max": 3300,
+          "prom": 3300,
+          "variacion": -0.6
         }
       ],
       "fuente": "Mercado Agroganadero de Cañuelas (MAG)",
       "fuenteUrl": "https://www.mercadoagroganadero.com.ar",
-      "actualizado": "2026-11-27"
+      "actualizado": "2026-11-30"
     },
     {
       "id": "invernada",
@@ -261,41 +135,41 @@
           "nombre": "Soja",
           "min": null,
           "max": null,
-          "prom": 570000,
-          "variacion": 0
+          "prom": 575000,
+          "variacion": 0.9
         },
         {
           "nombre": "Maíz",
           "min": null,
           "max": null,
-          "prom": 270725,
-          "variacion": 0
+          "prom": 271320,
+          "variacion": 0.2
         },
         {
           "nombre": "Trigo",
           "min": null,
           "max": null,
-          "prom": 297000,
-          "variacion": 0
+          "prom": 295000,
+          "variacion": -0.7
         },
         {
           "nombre": "Girasol",
           "min": null,
           "max": null,
-          "prom": 748475,
-          "variacion": 0
+          "prom": 742140,
+          "variacion": -0.8
         },
         {
           "nombre": "Sorgo",
           "min": null,
           "max": null,
-          "prom": 289500,
-          "variacion": 0
+          "prom": 295260,
+          "variacion": 2
         }
       ],
       "fuente": "Cámara Arbitral de Cereales — BCR (Rosario)",
       "fuenteUrl": "https://www.cac.bcr.com.ar/es/precios-de-pizarra",
-      "actualizado": "2026-11-26"
+      "actualizado": "2026-11-27"
     },
     {
       "id": "monedas",
@@ -307,60 +181,60 @@
           "nombre": "Dólar oficial",
           "min": null,
           "max": null,
-          "prom": 1625,
-          "compra": 1575,
-          "venta": 1625,
-          "variacion": 0
+          "prom": 1630,
+          "compra": 1580,
+          "venta": 1630,
+          "variacion": 0.3
         },
         {
           "nombre": "Dólar blue",
           "min": null,
           "max": null,
-          "prom": 1695,
-          "compra": 1675,
-          "venta": 1695,
-          "variacion": 0
+          "prom": 1680,
+          "compra": 1660,
+          "venta": 1680,
+          "variacion": -0.9
         },
         {
           "nombre": "Euro oficial",
           "min": null,
           "max": null,
-          "prom": 1757.475,
-          "compra": 1743.63,
-          "venta": 1757.475,
-          "variacion": 0
+          "prom": 1754.417,
+          "compra": 1740.6072,
+          "venta": 1754.417,
+          "variacion": -0.2
         },
         {
           "nombre": "Euro blue",
           "min": null,
           "max": null,
-          "prom": 1863,
-          "compra": 1841,
-          "venta": 1863,
-          "variacion": 0
+          "prom": 1846,
+          "compra": 1824,
+          "venta": 1846,
+          "variacion": -0.9
         },
         {
           "nombre": "Real oficial",
           "min": null,
           "max": null,
-          "prom": 290.939,
-          "compra": 290.7828,
-          "venta": 290.939,
-          "variacion": 0.1
+          "prom": 289.3725,
+          "compra": 289.2183,
+          "venta": 289.3725,
+          "variacion": -0.5
         },
         {
           "nombre": "Real blue",
           "min": null,
           "max": null,
-          "prom": 303.47,
-          "compra": 299.89,
-          "venta": 303.47,
-          "variacion": 0.1
+          "prom": 298.25,
+          "compra": 294.7,
+          "venta": 298.25,
+          "variacion": -1.7
         }
       ],
       "fuente": "dolarapi.com · bluelytics.com.ar",
       "fuenteUrl": "https://dolarapi.com",
-      "actualizado": "2026-11-28"
+      "actualizado": "2026-11-30"
     }
   ]
 }
