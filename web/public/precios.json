@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-01T01:32:24.626Z",
+  "generado": "2026-12-01T11:23:09.542Z",
   "bloques": [
     {
       "id": "gordo",
@@ -15,30 +15,93 @@
       },
       "categorias": [
         {
+          "nombre": "Novillo EyB 461-490",
+          "min": 3800,
+          "max": 3800,
+          "prom": 3800,
+          "variacion": null
+        },
+        {
+          "nombre": "Novillo EyB 491-520",
+          "min": 4300,
+          "max": 4300,
+          "prom": 4300,
+          "variacion": null
+        },
+        {
+          "nombre": "Novillo EyB +520",
+          "min": 4250,
+          "max": 4250,
+          "prom": 4250,
+          "variacion": null
+        },
+        {
+          "nombre": "Novillo liviano",
+          "min": 3600,
+          "max": 3600,
+          "prom": 3600,
+          "variacion": null
+        },
+        {
+          "nombre": "Vaquillona EyB pesada",
+          "min": 3500,
+          "max": 3500,
+          "prom": 3500,
+          "variacion": null
+        },
+        {
+          "nombre": "Vaquillona",
+          "min": 3300,
+          "max": 3300,
+          "prom": 3153.8,
+          "variacion": null
+        },
+        {
           "nombre": "Vaca buena",
-          "min": 2900,
+          "min": 2300,
           "max": 3000,
-          "prom": 2933.147,
-          "variacion": 1.2
+          "prom": 2571.791,
+          "variacion": -12.3
         },
         {
           "nombre": "Vaca regular",
-          "min": 2800,
-          "max": 2800,
-          "prom": 2800,
-          "variacion": 5.4
+          "min": 2900,
+          "max": 2900,
+          "prom": 2900,
+          "variacion": 3.6
+        },
+        {
+          "nombre": "Vaca conserva inferior",
+          "min": 2200,
+          "max": 2200,
+          "prom": 2200,
+          "variacion": null
         },
         {
           "nombre": "Toro",
-          "min": 3300,
-          "max": 3300,
-          "prom": 3300,
-          "variacion": -0.6
+          "min": 3500,
+          "max": 3500,
+          "prom": 3500,
+          "variacion": 6.1
+        },
+        {
+          "nombre": "Toro regular",
+          "min": 3400,
+          "max": 3400,
+          "prom": 3400,
+          "variacion": null
+        },
+        {
+          "nombre": "MEJ regular",
+          "min": 2600,
+          "max": 2600,
+          "prom": 2600,
+          "variacion": null
         }
       ],
       "fuente": "Mercado Agroganadero de Cañuelas (MAG)",
       "fuenteUrl": "https://www.mercadoagroganadero.com.ar",
-      "actualizado": "2026-11-30"
+      "actualizado": "2026-12-01"
     },
     {
       "id": "invernada",
@@ -136,35 +199,35 @@
           "min": null,
           "max": null,
           "prom": 575000,
-          "variacion": 0.9
+          "variacion": 0
         },
         {
           "nombre": "Maíz",
           "min": null,
           "max": null,
           "prom": 271320,
-          "variacion": 0.2
+          "variacion": 0
         },
         {
           "nombre": "Trigo",
           "min": null,
           "max": null,
           "prom": 295000,
-          "variacion": -0.7
+          "variacion": 0
         },
         {
           "nombre": "Girasol",
           "min": null,
           "max": null,
           "prom": 742140,
-          "variacion": -0.8
+          "variacion": 0
         },
         {
           "nombre": "Sorgo",
           "min": null,
           "max": null,
           "prom": 295260,
-          "variacion": 2
+          "variacion": 0
         }
       ],
       "fuente": "Cámara Arbitral de Cereales — BCR (Rosario)",
@@ -184,7 +247,7 @@
           "prom": 1630,
           "compra": 1580,
           "venta": 1630,
-          "variacion": 0.3
+          "variacion": 0
         },
         {
           "nombre": "Dólar blue",
@@ -193,7 +256,7 @@
           "prom": 1680,
           "compra": 1660,
           "venta": 1680,
-          "variacion": -0.9
+          "variacion": 0
         },
         {
           "nombre": "Euro oficial",
@@ -202,16 +265,16 @@
           "prom": 1754.417,
           "compra": 1740.6072,
           "venta": 1754.417,
-          "variacion": -0.2
+          "variacion": 0
         },
         {
           "nombre": "Euro blue",
           "min": null,
           "max": null,
-          "prom": 1846,
-          "compra": 1824,
-          "venta": 1846,
-          "variacion": -0.9
+          "prom": 1826,
+          "compra": 1804,
+          "venta": 1826,
+          "variacion": -1.1
         },
         {
           "nombre": "Real oficial",
@@ -220,7 +283,7 @@
           "prom": 289.3725,
           "compra": 289.2183,
           "venta": 289.3725,
-          "variacion": -0.5
+          "variacion": 0
         },
         {
           "nombre": "Real blue",
@@ -229,12 +292,12 @@
           "prom": 298.25,
           "compra": 294.7,
           "venta": 298.25,
-          "variacion": -1.7
+          "variacion": 0
         }
       ],
       "fuente": "dolarapi.com · bluelytics.com.ar",
       "fuenteUrl": "https://dolarapi.com",
-      "actualizado": "2026-11-30"
+      "actualizado": "2026-12-01"
     }
   ]
 }
