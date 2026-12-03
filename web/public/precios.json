@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-02T17:56:59.734Z",
+  "generado": "2026-12-03T14:48:37.782Z",
   "bloques": [
     {
       "id": "gordo",
@@ -261,41 +261,41 @@
           "nombre": "Soja",
           "min": null,
           "max": null,
-          "prom": 580000,
-          "variacion": 1.8
+          "prom": 575000,
+          "variacion": -0.9
         },
         {
           "nombre": "Maíz",
           "min": null,
           "max": null,
-          "prom": 276600,
-          "variacion": 1.6
+          "prom": 282660,
+          "variacion": 2.2
         },
         {
           "nombre": "Trigo",
           "min": null,
           "max": null,
-          "prom": 299100,
-          "variacion": 2.6
+          "prom": 313170,
+          "variacion": 4.7
         },
         {
           "nombre": "Girasol",
           "min": null,
           "max": null,
-          "prom": 723600,
-          "variacion": -0.7
+          "prom": 722700,
+          "variacion": -0.1
         },
         {
           "nombre": "Sorgo",
           "min": null,
           "max": null,
-          "prom": 297480,
-          "variacion": 0.4
+          "prom": 297110,
+          "variacion": -0.1
         }
       ],
       "fuente": "Cámara Arbitral de Cereales — BCR (Rosario)",
       "fuenteUrl": "https://www.cac.bcr.com.ar/es/precios-de-pizarra",
-      "actualizado": "2026-12-01"
+      "actualizado": "2026-12-02"
     },
     {
       "id": "monedas",
@@ -307,60 +307,60 @@
           "nombre": "Dólar oficial",
           "min": null,
           "max": null,
-          "prom": 1645,
-          "compra": 1595,
-          "venta": 1645,
-          "variacion": 0.3
+          "prom": 1640,
+          "compra": 1590,
+          "venta": 1640,
+          "variacion": -0.3
         },
         {
           "nombre": "Dólar blue",
           "min": null,
           "max": null,
-          "prom": 1670,
-          "compra": 1650,
-          "venta": 1670,
+          "prom": 1675,
+          "compra": 1655,
+          "venta": 1675,
           "variacion": 0.3
         },
         {
           "nombre": "Euro oficial",
           "min": null,
           "max": null,
-          "prom": 1758.8109,
-          "compra": 1745.0016,
-          "venta": 1758.8109,
-          "variacion": 0
+          "prom": 1753.244,
+          "compra": 1739.4586,
+          "venta": 1753.244,
+          "variacion": -0.3
         },
         {
           "nombre": "Euro blue",
           "min": null,
           "max": null,
-          "prom": 1815,
-          "compra": 1793,
-          "venta": 1815,
+          "prom": 1821,
+          "compra": 1799,
+          "venta": 1821,
           "variacion": 0.3
         },
         {
           "nombre": "Real oficial",
           "min": null,
           "max": null,
-          "prom": 289.569,
-          "compra": 289.4152,
-          "venta": 289.569,
-          "variacion": 0
+          "prom": 288.329,
+          "compra": 288.3276,
+          "venta": 288.329,
+          "variacion": -0.4
         },
         {
           "nombre": "Real blue",
           "min": null,
           "max": null,
-          "prom": 293.97,
-          "compra": 290.45,
-          "venta": 293.97,
-          "variacion": 0
+          "prom": 294.48,
+          "compra": 290.97,
+          "venta": 294.48,
+          "variacion": 0.2
         }
       ],
       "fuente": "dolarapi.com · bluelytics.com.ar",
       "fuenteUrl": "https://dolarapi.com",
-      "actualizado": "2026-12-02"
+      "actualizado": "2026-12-03"
     }
   ]
 }
