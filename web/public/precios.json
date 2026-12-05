@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T20:32:40.512Z",
+  "generado": "2026-12-05T03:59:48.226Z",
   "bloques": [
     {
       "id": "gordo",
@@ -269,28 +269,28 @@
           "min": null,
           "max": null,
           "prom": 288000,
-          "variacion": 1.9
+          "variacion": 0
         },
         {
           "nombre": "Trigo",
           "min": null,
           "max": null,
           "prom": 318600,
-          "variacion": 1.7
+          "variacion": 0
         },
         {
           "nombre": "Girasol",
           "min": null,
           "max": null,
           "prom": 716000,
-          "variacion": -0.9
+          "variacion": 0
         },
         {
           "nombre": "Sorgo",
           "min": null,
           "max": null,
           "prom": 297670,
-          "variacion": 0.2
+          "variacion": 0
         }
       ],
       "fuente": "Cámara Arbitral de Cereales — BCR (Rosario)",
@@ -319,7 +319,7 @@
           "prom": 1660,
           "compra": 1640,
           "venta": 1660,
-          "variacion": -0.3
+          "variacion": 0
         },
         {
           "nombre": "Euro oficial",
@@ -328,7 +328,7 @@
           "prom": 1757.3261,
           "compra": 1743.5392,
           "venta": 1757.3261,
-          "variacion": 0.3
+          "variacion": 0
         },
         {
           "nombre": "Euro blue",
@@ -337,30 +337,30 @@
           "prom": 1804,
           "compra": 1783,
           "venta": 1804,
-          "variacion": -0.3
+          "variacion": 0
         },
         {
           "nombre": "Real oficial",
           "min": null,
           "max": null,
-          "prom": 284.2391,
-          "compra": 284.0915,
-          "venta": 284.2391,
-          "variacion": -0.4
+          "prom": 284.2705,
+          "compra": 284.1229,
+          "venta": 284.2705,
+          "variacion": 0
         },
         {
           "nombre": "Real blue",
           "min": null,
           "max": null,
-          "prom": 286.83,
-          "compra": 283.38,
-          "venta": 286.83,
-          "variacion": -0.7
+          "prom": 286.86,
+          "compra": 283.41,
+          "venta": 286.86,
+          "variacion": 0
         }
       ],
       "fuente": "dolarapi.com · bluelytics.com.ar",
       "fuenteUrl": "https://dolarapi.com",
-      "actualizado": "2026-12-04"
+      "actualizado": "2026-12-05"
     }
   ]
 }
