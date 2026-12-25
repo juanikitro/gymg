@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T18:30:46.354Z",
+  "generado": "2026-12-25T02:51:17.974Z",
   "bloques": [
     {
       "id": "gordo",
@@ -272,7 +272,7 @@
           "prom": 1748.827,
           "compra": 1735.1184,
           "venta": 1748.827,
-          "variacion": 0.4
+          "variacion": 0
         },
         {
           "nombre": "Euro blue",
