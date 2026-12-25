@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25T02:51:17.974Z",
+  "generado": "2026-12-25T18:32:19.936Z",
   "bloques": [
     {
       "id": "gordo",
@@ -278,33 +278,33 @@
           "nombre": "Euro blue",
           "min": null,
           "max": null,
-          "prom": 1814,
-          "compra": 1793,
-          "venta": 1814,
-          "variacion": 0
+          "prom": 1833,
+          "compra": 1812,
+          "venta": 1833,
+          "variacion": 1
         },
         {
           "nombre": "Real oficial",
           "min": null,
           "max": null,
-          "prom": 288.5343,
-          "compra": 288.3829,
-          "venta": 288.5343,
+          "prom": 288.6421,
+          "compra": 288.4907,
+          "venta": 288.6421,
           "variacion": 0
         },
         {
           "nombre": "Real blue",
           "min": null,
           "max": null,
-          "prom": 297.25,
-          "compra": 293.76,
-          "venta": 297.25,
+          "prom": 297.36,
+          "compra": 293.87,
+          "venta": 297.36,
           "variacion": 0
         }
       ],
       "fuente": "dolarapi.com · bluelytics.com.ar",
       "fuenteUrl": "https://dolarapi.com",
-      "actualizado": "2026-12-24"
+      "actualizado": "2026-12-25"
     }
   ]
 }
