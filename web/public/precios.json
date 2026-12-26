@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25T18:32:19.936Z",
+  "generado": "2026-12-26T02:42:11.712Z",
   "bloques": [
     {
       "id": "gordo",
@@ -281,7 +281,7 @@
           "prom": 1833,
           "compra": 1812,
           "venta": 1833,
-          "variacion": 1
+          "variacion": 0
         },
         {
           "nombre": "Real oficial",
