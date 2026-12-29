@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T22:11:17.974Z",
+  "generado": "2026-12-29T04:30:55.085Z",
   "bloques": [
     {
       "id": "gordo",
@@ -150,35 +150,35 @@
           "min": null,
           "max": null,
           "prom": 585000,
-          "variacion": 1.4
+          "variacion": 0
         },
         {
           "nombre": "Maíz",
           "min": null,
           "max": null,
           "prom": 291600,
-          "variacion": 0.1
+          "variacion": 0
         },
         {
           "nombre": "Trigo",
           "min": null,
           "max": null,
           "prom": 332100,
-          "variacion": 0.1
+          "variacion": 0
         },
         {
           "nombre": "Girasol",
           "min": null,
           "max": null,
           "prom": 607500,
-          "variacion": 1.3
+          "variacion": 0
         },
         {
           "nombre": "Sorgo",
           "min": null,
           "max": null,
           "prom": 291600,
-          "variacion": 0.1
+          "variacion": 0
         }
       ],
       "fuente": "Cámara Arbitral de Cereales — BCR (Rosario)",
@@ -207,7 +207,7 @@
           "prom": 1720,
           "compra": 1700,
           "venta": 1720,
-          "variacion": 0.9
+          "variacion": 0
         },
         {
           "nombre": "Euro oficial",
@@ -216,7 +216,7 @@
           "prom": 1740.84,
           "compra": 1727.1755,
           "venta": 1740.84,
-          "variacion": -0.5
+          "variacion": 0
         },
         {
           "nombre": "Euro blue",
@@ -225,7 +225,7 @@
           "prom": 1849,
           "compra": 1828,
           "venta": 1849,
-          "variacion": 0.9
+          "variacion": 0
         },
         {
           "nombre": "Real oficial",
@@ -234,7 +234,7 @@
           "prom": 286.8556,
           "compra": 286.706,
           "venta": 286.8556,
-          "variacion": -0.6
+          "variacion": 0
         },
         {
           "nombre": "Real blue",
@@ -243,12 +243,12 @@
           "prom": 298.12,
           "compra": 294.66,
           "venta": 298.12,
-          "variacion": 0.3
+          "variacion": 0
         }
       ],
       "fuente": "dolarapi.com · bluelytics.com.ar",
       "fuenteUrl": "https://dolarapi.com",
-      "actualizado": "2026-12-28"
+      "actualizado": "2026-12-29"
     }
   ]
 }
