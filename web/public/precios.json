@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T03:16:53.574Z",
+  "generado": "2026-12-31T19:40:29.735Z",
   "bloques": [
     {
       "id": "gordo",
@@ -220,35 +220,35 @@
           "min": null,
           "max": null,
           "prom": 587000,
-          "variacion": -0.2
+          "variacion": 0
         },
         {
           "nombre": "Maíz",
           "min": null,
           "max": null,
           "prom": 289350,
-          "variacion": -0.2
+          "variacion": 0
         },
         {
           "nombre": "Trigo",
           "min": null,
           "max": null,
           "prom": 335550,
-          "variacion": 0.2
+          "variacion": 0
         },
         {
           "nombre": "Girasol",
           "min": null,
           "max": null,
           "prom": 632190,
-          "variacion": 0.1
+          "variacion": 0
         },
         {
           "nombre": "Sorgo",
           "min": null,
           "max": null,
           "prom": 299880,
-          "variacion": 0.1
+          "variacion": 0
         }
       ],
       "fuente": "Cámara Arbitral de Cereales — BCR (Rosario)",
@@ -301,19 +301,19 @@
           "nombre": "Real oficial",
           "min": null,
           "max": null,
-          "prom": 284.7198,
-          "compra": 284.5722,
-          "venta": 284.7198,
-          "variacion": 0.1
+          "prom": 285.1761,
+          "compra": 285.0281,
+          "venta": 285.1761,
+          "variacion": 0.2
         },
         {
           "nombre": "Real blue",
           "min": null,
           "max": null,
-          "prom": 295.04,
-          "compra": 291.6,
-          "venta": 295.04,
-          "variacion": 0.1
+          "prom": 295.51,
+          "compra": 292.07,
+          "venta": 295.51,
+          "variacion": 0.2
         }
       ],
       "fuente": "dolarapi.com · bluelytics.com.ar",
