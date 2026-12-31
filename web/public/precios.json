@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T19:15:25.859Z",
+  "generado": "2026-12-31T03:16:53.574Z",
   "bloques": [
     {
       "id": "gordo",
@@ -219,41 +219,41 @@
           "nombre": "Soja",
           "min": null,
           "max": null,
-          "prom": 588000,
-          "variacion": 1.4
+          "prom": 587000,
+          "variacion": -0.2
         },
         {
           "nombre": "Maíz",
           "min": null,
           "max": null,
-          "prom": 290000,
-          "variacion": 1
+          "prom": 289350,
+          "variacion": -0.2
         },
         {
           "nombre": "Trigo",
           "min": null,
           "max": null,
-          "prom": 335000,
-          "variacion": 0.8
+          "prom": 335550,
+          "variacion": 0.2
         },
         {
           "nombre": "Girasol",
           "min": null,
           "max": null,
-          "prom": 631800,
-          "variacion": 3.9
+          "prom": 632190,
+          "variacion": 0.1
         },
         {
           "nombre": "Sorgo",
           "min": null,
           "max": null,
-          "prom": 299700,
-          "variacion": 2.7
+          "prom": 299880,
+          "variacion": 0.1
         }
       ],
       "fuente": "Cámara Arbitral de Cereales — BCR (Rosario)",
       "fuenteUrl": "https://www.cac.bcr.com.ar/es/precios-de-pizarra",
-      "actualizado": "2026-12-29"
+      "actualizado": "2026-12-30"
     },
     {
       "id": "monedas",
@@ -277,7 +277,7 @@
           "prom": 1715,
           "compra": 1695,
           "venta": 1715,
-          "variacion": -0.3
+          "variacion": 0
         },
         {
           "nombre": "Euro oficial",
@@ -286,7 +286,7 @@
           "prom": 1730.734,
           "compra": 1717.1253,
           "venta": 1730.734,
-          "variacion": -0.2
+          "variacion": 0
         },
         {
           "nombre": "Euro blue",
@@ -295,30 +295,30 @@
           "prom": 1824,
           "compra": 1803,
           "venta": 1824,
-          "variacion": -0.3
+          "variacion": 0
         },
         {
           "nombre": "Real oficial",
           "min": null,
           "max": null,
-          "prom": 284.3146,
-          "compra": 284.1676,
-          "venta": 284.3146,
-          "variacion": -0.9
+          "prom": 284.7198,
+          "compra": 284.5722,
+          "venta": 284.7198,
+          "variacion": 0.1
         },
         {
           "nombre": "Real blue",
           "min": null,
           "max": null,
-          "prom": 294.62,
-          "compra": 291.19,
-          "venta": 294.62,
-          "variacion": -1.2
+          "prom": 295.04,
+          "compra": 291.6,
+          "venta": 295.04,
+          "variacion": 0.1
         }
       ],
       "fuente": "dolarapi.com · bluelytics.com.ar",
       "fuenteUrl": "https://dolarapi.com",
-      "actualizado": "2026-12-30"
+      "actualizado": "2026-12-31"
     }
   ]
 }
