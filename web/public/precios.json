@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T19:40:29.735Z",
+  "generado": "2027-01-01T03:26:03.259Z",
   "bloques": [
     {
       "id": "gordo",
@@ -304,7 +304,7 @@
           "prom": 285.1761,
           "compra": 285.0281,
           "venta": 285.1761,
-          "variacion": 0.2
+          "variacion": 0
         },
         {
           "nombre": "Real blue",
@@ -313,12 +313,12 @@
           "prom": 295.51,
           "compra": 292.07,
           "venta": 295.51,
-          "variacion": 0.2
+          "variacion": 0
         }
       ],
       "fuente": "dolarapi.com · bluelytics.com.ar",
       "fuenteUrl": "https://dolarapi.com",
-      "actualizado": "2026-12-31"
+      "actualizado": "2027-01-01"
     }
   ]
 }
